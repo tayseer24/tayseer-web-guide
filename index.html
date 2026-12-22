@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayseer Shatnawi | دليلك المبسّط لتعلّم HTML و CSS و JavaScript</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e44d26'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23ffffff'%3ETS%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="موقع تعليمي حديث وتفاعلي من إعداد Tayseer Shatnawi يشرح أساسيات لغات تطوير الويب HTML و CSS و JavaScript للمبتدئين بطريقة مبسّطة وممتعة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- شريط التنقل العلوي -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="الصفحة الرئيسية - Tayseer Shatnawi">
+        <span class="brand-mark" aria-hidden="true">TS</span>
+        <span class="brand-text">
+          <strong>Tayseer Shatnawi</strong>
+          <small>أكاديمية الويب للمبتدئين</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#intro">البداية</a>
+        <a href="#languages">شرح اللغات</a>
+        <a href="#playground">مختبر CSS</a>
+        <a href="#editor">جرّب الكود</a>
+        <a href="#quiz">اختبر نفسك</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="تبديل المظهر الفاتح والداكن" title="تبديل المظهر">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-author">إعداد وتصميم: <span>Tayseer Shatnawi</span></p>
+          <h1>ابدأ رحلتك في عالم الويب مع HTML و CSS و JavaScript</h1>
+          <p class="hero-lead">
+            دليل تفاعلي حيوي يبسّط لك الأساسيات خطوة بخطوة: كيف تبني هيكل الصفحة، وتصمّم مظهرها بألوان جذابة، وتضيف لها التفاعل والذكاء — مع تجارب مباشرة داخل المتصفح.
+          </p>
+          <div class="hero-cta">
+            <a href="#languages" class="btn btn-primary">استكشف اللغات الثلاث</a>
+            <a href="#editor" class="btn btn-secondary">جرّب كتابة الكود</a>
+          </div>
+          <dl class="hero-stats" aria-label="محتويات الدليل">
+            <div>
+              <dt>لغات أساسية</dt>
+              <dd>3 لغات</dd>
+            </div>
+            <div>
+              <dt>مختبر ومحرّر</dt>
+              <dd>تجربة فورية</dd>
+            </div>
+            <div>
+              <dt>اختبار سريع</dt>
+              <dd>6 أسئلة تفاعلية</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- عرض تفاعلي يوضح دور كل لغة -->
+        <div class="hero-demo" aria-label="مثال تفاعلي يوضح الفرق بين HTML و CSS و JavaScript">
+          <div class="demo-header">
+            <span class="demo-title">شاهد كيف تعمل اللغات معاً</span>
+            <div class="layer-switches" role="group" aria-label="طبقات البطاقة">
+              <button type="button" class="layer-btn is-active" data-layer="html" disabled>HTML</button>
+              <button type="button" class="layer-btn is-active" data-layer="css" id="toggleCssLayer">CSS</button>
+              <button type="button" class="layer-btn is-active" data-layer="js" id="toggleJsLayer">JS</button>
+            </div>
+          </div>
+
+          <div class="demo-stage mode-styled mode-interactive" id="heroStage">
+            <article class="sample-card" id="heroSampleCard">
+              <div class="sample-media" aria-hidden="true">
+                <svg viewBox="0 0 120 72" width="120" height="72" fill="none">
+                  <rect width="120" height="72" rx="12" fill="currentColor" opacity="0.14"/>
+                  <path d="M16 56L42 30L60 48L82 22L104 56H16Z" fill="currentColor" opacity="0.55"/>
+                  <circle cx="34" cy="22" r="7" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="sample-body">
+                <h3>بطاقة تعلّم تفاعلية</h3>
+                <p>اضغط على أزرار الطبقات بالأعلى لتلاحظ فرق الهيكل والتصميم والتفاعل.</p>
+                <div class="sample-actions">
+                  <button type="button" class="sample-btn" id="heroLikeBtn">أعجبني (<span id="heroLikeCount">0</span>)</button>
+                  <span class="sample-status" id="heroSampleStatus">التفاعل مفعّل!</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="demo-caption" id="heroDemoCaption">
+            الآن ترى الطبقات الثلاث معاً: <strong>HTML</strong> تبني العناصر، و<strong>CSS</strong> تنسّقها بالألوان والأبعاد، و<strong>JavaScript</strong> تجعل زر الإعجاب يعمل.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- تشبيه سريع للبداية -->
+    <section class="section intro-section" id="intro">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">الفكرة ببساطة</span>
+          <h2>تخيّل صفحة الويب كأنها منزل حديث</h2>
+          <p>كل لغة من اللغات الثلاث تؤدي دوراً محدداً ومكمّلاً للغتين الأخريين.</p>
+        </div>
+
+        <div class="analogy-grid">
+          <article class="analogy-card accent-html">
+            <div class="card-badge" aria-hidden="true">&lt;/&gt;</div>
+            <h3>HTML — البناء والهيكل</h3>
+            <p class="card-sub">HyperText Markup Language</p>
+            <p>مثل الجدران والأبواب والنوافذ؛ تحدّد ما هي العناوين والفقرات والصور والأزرار الموجودة في الصفحة.</p>
+            <a href="#languages" class="inline-link" data-open-lang="html">تعلّم أساسيات HTML ←</a>
+          </article>
+
+          <article class="analogy-card accent-css">
+            <div class="card-badge" aria-hidden="true">#</div>
+            <h3>CSS — الألوان والتصميم</h3>
+            <p class="card-sub">Cascading Style Sheets</p>
+            <p>مثل الدهان والأثاث والإضاءة؛ تمنح الموقع ألوانه وخطوطه وتوزيع العناصر وتجاوبه مع شاشات الجوال.</p>
+            <a href="#languages" class="inline-link" data-open-lang="css">تعلّم أساسيات CSS ←</a>
+          </article>
+
+          <article class="analogy-card accent-js">
+            <div class="card-badge" aria-hidden="true">JS</div>
+            <h3>JavaScript — الحركة والتفاعل</h3>
+            <p class="card-sub">لغة برمجة الويب</p>
+            <p>مثل الكهرباء والأجهزة الذكية؛ تستجيب لنقرات المستخدم وتحدّث المحتوى وتحسب النتائج وتتحقق من النماذج.</p>
+            <a href="#languages" class="inline-link" data-open-lang="js">تعلّم أساسيات JavaScript ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الشرح المبدئي التفصيلي للغات الثلاث -->
+    <section class="section languages-section" id="languages">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">الشرح المبدئي</span>
+          <h2>تعرّف على كل لغة عن قرب</h2>
+          <p>اختر اللغة التي تريد استكشافها لتشاهد أهم مفاهيمها مع أمثلة عملية جاهزة للنسخ.</p>
+        </div>
+
+        <div class="lang-tabs" role="tablist" aria-label="اختيار لغة الويب">
+          <button type="button" class="lang-tab is-active" role="tab" aria-selected="true" aria-controls="panel-html" id="tab-html" data-lang="html">
+            <span class="dot dot-html"></span> HTML — الهيكل
+          </button>
+          <button type="button" class="lang-tab" role="tab" aria-selected="false" aria-controls="panel-css" id="tab-css" data-lang="css">
+            <span class="dot dot-css"></span> CSS — التصميم
+          </button>
+          <button type="button" class="lang-tab" role="tab" aria-selected="false" aria-controls="panel-js" id="tab-js" data-lang="js">
+            <span class="dot dot-js"></span> JavaScript — التفاعل
+          </button>
+        </div>
+
+        <!-- لوحة HTML -->
+        <div class="lang-panel is-active accent-html" id="panel-html" role="tabpanel" aria-labelledby="tab-html">
+          <div class="panel-overview">
+            <div>
+              <h3>ما هي لغة HTML؟</h3>
+              <p>
+                هي لغة <strong>ترميز</strong> وليست لغة برمجة؛ نستخدمها لتنظيم محتوى صفحة الويب داخل <strong>وسوم (Tags)</strong> تحيط بالنصوص والوسائط لتخبر المتصفح كيف يعرض كل جزء (عنوان رئيسي، فقرة، رابط، صورة، أو قائمة).
+              </p>
+              <ul class="concept-list">
+                <li><strong>العنصر (Element):</strong> يتكوّن غالباً من وسم فتح <code>&lt;p&gt;</code> ومحتوى ووسم إغلاق <code>&lt;/p&gt;</code>.</li>
+                <li><strong>السمات (Attributes):</strong> معلومات إضافية داخل وسم الفتح مثل <code>href</code> للرابط أو <code>alt</code> لوصف الصورة.</li>
+                <li><strong>الدلالة (Semantic HTML):</strong> استخدام وسوم واضحة مثل <code>&lt;header&gt;</code> و<code>&lt;main&gt;</code> و<code>&lt;footer&gt;</code> لتحسين الفهم ومحركات البحث.</li>
+              </ul>
+            </div>
+
+            <div class="code-box" dir="ltr">
+              <div class="code-head">
+                <span>index.html</span>
+                <button type="button" class="copy-btn" data-copy-target="code-html">نسخ الكود</button>
+              </div>
+              <pre><code id="code-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;أول صفحة لي&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;مرحباً بك في موقع Tayseer Shatnawi&lt;/h1&gt;
+    &lt;p&gt;هذه أول فقرة أكتبها بلغة HTML.&lt;/p&gt;
+    &lt;a href="#intro"&gt;ابدأ التعلّم&lt;/a&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+          </div>
+
+          <div class="ref-section">
+            <h4>أهم وسوم HTML للمبتدئين</h4>
+            <div class="ref-grid">
+              <div class="ref-item"><code>&lt;h1&gt; ... &lt;h6&gt;</code><span>العناوين من الأكبر (h1) إلى الأصغر (h6).</span></div>
+              <div class="ref-item"><code>&lt;p&gt;</code><span>إنشاء فقرة نصية واضحة ومستقلة.</span></div>
+              <div class="ref-item"><code>&lt;a href=""&gt;</code><span>رابط ينقل المستخدم إلى صفحة أو قسم آخر.</span></div>
+              <div class="ref-item"><code>&lt;img src="" alt=""&gt;</code><span>عرض صورة مع نص بديل يشرحها.</span></div>
+              <div class="ref-item"><code>&lt;ul&gt; / &lt;li&gt;</code><span>إنشاء قائمة نقطية مرتّبة أو غير مرتّبة.</span></div>
+              <div class="ref-item"><code>&lt;button&gt;</code><span>زر قابل للضغط والتفاعل مع المستخدم.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- لوحة CSS -->
+        <div class="lang-panel accent-css" id="panel-css" role="tabpanel" aria-labelledby="tab-css" hidden>
+          <div class="panel-overview">
+            <div>
+              <h3>ما هي لغة CSS؟</h3>
+              <p>
+                هي لغة <strong>تنسيق</strong> تتحكم في المظهر البصري لعناصر HTML: الألوان، الخلفيات، الخطوط، المسافات، الحدود، وتخطيط الصفحة على مختلف الشاشات من الهاتف وحتى الحاسوب.
+              </p>
+              <ul class="concept-list">
+                <li><strong>المحدّد (Selector):</strong> يحدّد العنصر الذي نريد تلوينه أو تنسيقه (مثل <code>.card</code> أو <code>h1</code>).</li>
+                <li><strong>الخاصية والقيمة:</strong> قاعدة مثل <code>color: #1572B6;</code> تغيّر لون النص.</li>
+                <li><strong>نموذج الصندوق (Box Model):</strong> كل عنصر له محتوى ومسافة داخلية (<code>padding</code>) وحدود (<code>border</code>) ومسافة خارجية (<code>margin</code>).</li>
+              </ul>
+            </div>
+
+            <div class="code-box" dir="ltr">
+              <div class="code-head">
+                <span>style.css</span>
+                <button type="button" class="copy-btn" data-copy-target="code-css">نسخ الكود</button>
+              </div>
+              <pre><code id="code-css">.card {
+  background-color: #ffffff;
+  color: #1e293b;
+  padding: 24px;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}</code></pre>
+            </div>
+          </div>
+
+          <div class="ref-section">
+            <h4>أهم خصائص CSS للمبتدئين</h4>
+            <div class="ref-grid">
+              <div class="ref-item"><code>color / background</code><span>التحكم في لون النص ولون الخلفية.</span></div>
+              <div class="ref-item"><code>font-size / weight</code><span>تحديد حجم الخط وسماكته لوضوح القراءة.</span></div>
+              <div class="ref-item"><code>padding / margin</code><span>إضافة مسافات مريحة داخل العنصر وخارجه.</span></div>
+              <div class="ref-item"><code>border-radius</code><span>تدوير زوايا الصناديق والأزرار بنعومة.</span></div>
+              <div class="ref-item"><code>display: flex / grid</code><span>ترتيب العناصر بمرونة في صفوف وأعمدة.</span></div>
+              <div class="ref-item"><code>@media (...)</code><span>جعل التصميم متجاوباً مع الجوال واللوحي.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- لوحة JavaScript -->
+        <div class="lang-panel accent-js" id="panel-js" role="tabpanel" aria-labelledby="tab-js" hidden>
+          <div class="panel-overview">
+            <div>
+              <h3>ما هي لغة JavaScript؟</h3>
+              <p>
+                هي لغة <strong>البرمجة</strong> الأساسية التي تعمل مباشرة داخل المتصفح. تحوّل الصفحة الثابتة إلى تطبيق تفاعلي قادر على اتخاذ القرارات، حفظ البيانات، وتحديث المحتوى فوراً دون إعادة تحميل الصفحة.
+              </p>
+              <ul class="concept-list">
+                <li><strong>المتغيرات (Variables):</strong> لحفظ القيم مثل الاسم أو النقاط باستخدام <code>const</code> و<code>let</code>.</li>
+                <li><strong>الدوال (Functions):</strong> مجموعة أوامر منظّمة نعيد استخدامها عند الحاجة.</li>
+                <li><strong>الأحداث والـ DOM:</strong> الاستماع لنقرة زر (<code>click</code>) أو كتابة نص وتغيير الصفحة مباشرة.</li>
+              </ul>
+            </div>
+
+            <div class="code-box" dir="ltr">
+              <div class="code-head">
+                <span>script.js</span>
+                <button type="button" class="copy-btn" data-copy-target="code-js">نسخ الكود</button>
+              </div>
+              <pre><code id="code-js">let count = 0;
+const btn = document.querySelector("#likeBtn");
+const output = document.querySelector("#result");
+
+btn.addEventListener("click", () =&gt; {
+  count++;
+  output.textContent = `عدد الإعجابات: ${count}`;
+});</code></pre>
+            </div>
+          </div>
+
+          <!-- تجربة JS سريعة داخل البطاقة -->
+          <div class="ref-section">
+            <h4>جرّب مفعول JavaScript مباشرة</h4>
+            <div class="js-mini-demos">
+              <div class="mini-demo-box">
+                <p class="mini-label">1. تحية مخصصة بالمتغيرات</p>
+                <div class="mini-input-row">
+                  <input type="text" id="greetInput" placeholder="اكتب اسمك هنا..." value="Tayseer" aria-label="الاسم للترحيب" />
+                  <button type="button" class="btn-sm" id="greetBtn">رحّب بي</button>
+                </div>
+                <p class="mini-output" id="greetOutput">مرحباً يا Tayseer! أهلاً بك في JavaScript.</p>
+              </div>
+
+              <div class="mini-demo-box">
+                <p class="mini-label">2. عدّاد بالأحداث (Events)</p>
+                <div class="counter-row">
+                  <button type="button" class="counter-btn" id="decBtn" aria-label="إنقاص">−</button>
+                  <strong class="counter-val" id="counterVal">0</strong>
+                  <button type="button" class="counter-btn" id="incBtn" aria-label="زيادة">+</button>
+                  <button type="button" class="btn-sm btn-ghost" id="resetCountBtn">تصفير</button>
+                </div>
+                <p class="mini-output" id="counterOutput">اضغط + أو − لتحديث الرقم فورياً.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- مختبر CSS التفاعلي -->
+    <section class="section playground-section" id="playground">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">مختبر CSS</span>
+          <h2>غيّر الخصائص وشاهد النتيجة فوراً</h2>
+          <p>حرّك أشرطة التحكم أو اختر لوناً لترى كيف تغيّر CSS شكل البطاقة وتكتب الكود تلقائياً.</p>
+        </div>
+
+        <div class="playground-grid">
+          <div class="pg-controls">
+            <div class="control-group">
+              <span class="control-label">لون البطاقة الأساسي</span>
+              <div class="swatch-row" role="radiogroup" aria-label="اختيار اللون">
+                <button type="button" class="swatch is-selected" data-color="#1572B6" style="--sw:#1572B6" aria-label="أزرق CSS"></button>
+                <button type="button" class="swatch" data-color="#E44D26" style="--sw:#E44D26" aria-label="برتقالي HTML"></button>
+                <button type="button" class="swatch" data-color="#0D9488" style="--sw:#0D9488" aria-label="أخضر فيروزي"></button>
+                <button type="button" class="swatch" data-color="#D97706" style="--sw:#D97706" aria-label="عنبر ذهبي"></button>
+                <button type="button" class="swatch" data-color="#E11D48" style="--sw:#E11D48" aria-label="قرمزي حيوي"></button>
+              </div>
+            </div>
+
+            <label class="control-group">
+              <span class="control-row">
+                <span>تدوير الزوايا (border-radius)</span>
+                <output id="radiusOut">20px</output>
+              </span>
+              <input type="range" id="pgRadius" min="0" max="36" value="20" />
+            </label>
+
+            <label class="control-group">
+              <span class="control-row">
+                <span>المسافة الداخلية (padding)</span>
+                <output id="padOut">28px</output>
+              </span>
+              <input type="range" id="pgPadding" min="12" max="44" value="28" />
+            </label>
+
+            <label class="control-group">
+              <span class="control-row">
+                <span>حجم العنوان (font-size)</span>
+                <output id="fontOut">24px</output>
+              </span>
+              <input type="range" id="pgFont" min="16" max="34" value="24" />
+            </label>
+
+            <label class="control-group">
+              <span class="control-row">
+                <span>قوة الظل (box-shadow)</span>
+                <output id="shadowOut">متوسط</output>
+              </span>
+              <input type="range" id="pgShadow" min="0" max="3" value="2" />
+            </label>
+
+            <div class="code-box compact" dir="ltr">
+              <div class="code-head">
+                <span>الكود الناتج</span>
+                <button type="button" class="copy-btn" data-copy-target="pgCodeOut">نسخ</button>
+              </div>
+              <pre><code id="pgCodeOut"></code></pre>
+            </div>
+          </div>
+
+          <div class="pg-preview-wrap">
+            <div class="pg-card" id="pgCard">
+              <span class="pg-chip">CSS Live</span>
+              <h3 id="pgCardTitle">بطاقة بتصميمك الخاص</h3>
+              <p>هذا المثال يتغيّر في اللحظة نفسها التي تعدّل فيها القيم بجانبه، مما يسهّل عليك فهم تأثير كل خاصية.</p>
+              <button type="button" class="pg-btn" id="pgCardBtn">استكشف المزيد</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- محرّر الكود المباشر -->
+    <section class="section editor-section" id="editor">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">تطبيق عملي</span>
+          <h2>محرّر الكود المباشر — جرّب بنفسك</h2>
+          <p>اختر مثالاً جاهزاً أو عدّل الكود ثم اضغط «تشغيل الكود» لتشاهد النتيجة فوراً.</p>
+        </div>
+
+        <div class="editor-toolbar">
+          <div class="preset-group" role="group" aria-label="أمثلة جاهزة">
+            <button type="button" class="preset-btn is-active" data-preset="welcome">بطاقة ترحيب</button>
+            <button type="button" class="preset-btn" data-preset="button">زر يغيّر اللون</button>
+            <button type="button" class="preset-btn" data-preset="todo">قائمة مهام صغيرة</button>
+          </div>
+          <div class="editor-actions">
+            <button type="button" class="btn btn-secondary btn-sm-pad" id="resetEditorBtn">إعادة الضبط</button>
+            <button type="button" class="btn btn-primary btn-sm-pad" id="runEditorBtn">تشغيل الكود</button>
+          </div>
+        </div>
+
+        <div class="editor-grid">
+          <div class="editor-pane">
+            <div class="editor-tabs" role="tablist" aria-label="ملفات المحرر">
+              <button type="button" class="ed-tab is-active" role="tab" aria-selected="true" data-file="html">HTML</button>
+              <button type="button" class="ed-tab" role="tab" aria-selected="false" data-file="css">CSS</button>
+              <button type="button" class="ed-tab" role="tab" aria-selected="false" data-file="js">JavaScript</button>
+            </div>
+            <textarea id="codeEditor" class="code-textarea" dir="ltr" spellcheck="false" aria-label="محرر الكود"></textarea>
+          </div>
+
+          <div class="preview-pane">
+            <div class="preview-bar">
+              <span>المعاينة المباشرة</span>
+              <span class="live-indicator">جاهز للعرض</span>
+            </div>
+            <iframe id="livePreview" title="معاينة الكود المباشر" sandbox="allow-scripts"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- خارطة طريق مختصرة -->
+    <section class="section roadmap-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">مسار التعلّم</span>
+          <h2>من أين تبدأ كمبتدئ؟</h2>
+          <p>اتّبع هذه الخطوات الثلاث البسيطة لبناء أول مشروع ويب حقيقي خاص بك.</p>
+        </div>
+
+        <ol class="roadmap-grid">
+          <li class="roadmap-step accent-html">
+            <span class="step-num">01</span>
+            <h3>أتقن أساسيات HTML</h3>
+            <p>تعلّم كتابة العناوين والفقرات والروابط والصور والنماذج، وابنِ صفحة سيرة ذاتية بسيطة بدون ألوان أولاً.</p>
+          </li>
+          <li class="roadmap-step accent-css">
+            <span class="step-num">02</span>
+            <h3>أضف الجمال بـ CSS</h3>
+            <p>نسّق الألوان والخطوط والمسافات وتعلّم Flexbox وGrid وتجاوب الشاشات لتظهر صفحتك رائعة على الهاتف.</p>
+          </li>
+          <li class="roadmap-step accent-js">
+            <span class="step-num">03</span>
+            <h3>فعّل التفاعل بـ JavaScript</h3>
+            <p>اربط الأزرار بالوظائف، تعامل مع مدخلات المستخدم، وأنشئ مشاريع صغيرة مثل حاسبة أو قائمة مهام.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- اختبار تفاعلي سريع -->
+    <section class="section quiz-section" id="quiz">
+      <div class="container quiz-container">
+        <div class="section-heading">
+          <span class="section-tag">اختبر فهمك</span>
+          <h2>اختبار سريع في الأساسيات</h2>
+          <p>6 أسئلة قصيرة للتأكد من إلمامك بدور HTML و CSS و JavaScript.</p>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-progress-wrap">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+            <span class="quiz-step-text" id="quizStepText">السؤال 1 من 6</span>
+          </div>
+
+          <div id="quizBody">
+            <h3 class="quiz-question" id="quizQuestion"></h3>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback" id="quizFeedback" hidden></div>
+            <div class="quiz-footer">
+              <button type="button" class="btn btn-primary" id="quizNextBtn" disabled>السؤال التالي</button>
+            </div>
+          </div>
+
+          <div class="quiz-result" id="quizResult" hidden>
+            <h3 id="quizResultTitle">أحسنت!</h3>
+            <p id="quizResultScore"></p>
+            <p id="quizResultMsg"></p>
+            <button type="button" class="btn btn-primary" id="quizRetryBtn">إعادة الاختبار</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">TS</span>
+        <div>
+          <strong>Tayseer Shatnawi</strong>
+          <p>دليل تعليمي حديث لتعلّم HTML و CSS و JavaScript للمبتدئين.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#intro">الفكرة</a>
+        <a href="#languages">شرح اللغات</a>
+        <a href="#playground">مختبر CSS</a>
+        <a href="#editor">جرّب الكود</a>
+        <a href="#quiz">الاختبار</a>
+      </div>
+
+      <p class="footer-copy">© <span id="yearNow">2026</span> جميع الحقوق محفوظة لـ Tayseer Shatnawi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
